@@ -14,6 +14,8 @@ Following [this repo](https://github.com/timzhang642/3D-Machine-Learning), I use
 
 ## 3D Photography
 Novel view synthesis with **a single input image** based on **3D geometry**.
+- `[IJCV 2026]` GTA: Advancing Image-to-3D World Generation via Geometry Then Appearance Video Diffusion [[paper]](https://arxiv.org/abs/2605.12957) [[project page]](https://hanxinzhu-lab.github.io/GTA/)
+- `[arXiv 2025]` Matrix-3D: Omnidirectional Explorable 3D World Generation [[paper]](https://arxiv.org/abs/2508.08086) [[project page]](https://matrix-3d.github.io) [[code]](https://github.com/SkyworkAI/Matrix-3D) ☃️
 - `[arXiv 2024]` GenWarp: Single Image to Novel Views with Semantic-Preserving Generative Warping [[paper]](https://arxiv.org/abs/2405.17251) [[project page]](https://genwarp-nvs.github.io/) ☃️
 - `[CVPR 2024]` WonderJourney: Going from Anywhere to Everywhere [[paper]](https://arxiv.org/abs/2312.03884) [[code]](https://github.com/KovenYu/WonderJourney) [[project page]](https://kovenyu.com/wonderjourney/) :cloud:
 - `[CVPR 2024]` MultiDiff: Consistent Novel View Synthesis from a Single Image [[paper]](https://arxiv.org/abs/2406.18524v1) [[project page]](https://sirwyver.github.io/MultiDiff/)
@@ -56,6 +58,8 @@ Novel view synthesis with **a single input image** based on **3D geometry**.
 - `[SIGGRAPH 2018]` Stereo Magnification: Learning View Synthesis using Multiplane Images [[paper]](https://dl.acm.org/doi/pdf/10.1145/3197517.3201323) [[code]](https://github.com/google/stereo-magnification) [[project page]](https://tinghuiz.github.io/projects/mpi/) :airplane:
 
 3D photography of other kinds, such as relying on multi-view input, using modalities other than natural images, using generative methods without explicit 3D modeling.
+- `[CVPR 2025]` StarGen: A Spatiotemporal Autoregression Framework with Video Diffusion Model for Scalable and Controllable Scene Generation [[paper]](https://arxiv.org/abs/2501.05763) [[project page]](https://zju3dv.github.io/StarGen/)
+- `[3DV 2025]` CamCtrl3D: Single-Image Scene Exploration with Precise 3D Camera Control [[paper]](https://arxiv.org/abs/2501.06006) [[project page]](https://camctrl3d.github.io)
 - `[SIGGRAPH 2023]` ViP-NeRF: Visibility Prior for Sparse Input Neural Radiance Fields [[paper]](https://arxiv.org/abs/2305.00041) [[code]](https://github.com/NagabhushanSN95/ViP-NeRF) [[project page]](https://nagabhushansn95.github.io/publications/2023/ViP-NeRF.html) :taxi:
 - `[CVPR 2023]` Painting 3D Nature in 2D: View Synthesis of Natural Scenes from a Single Semantic Mask [[paper]](https://arxiv.org/abs/2302.07224) [[project page]](https://zju3dv.github.io/paintingnature/) :gem:
 - `[ICLR 2023]` Make-A-Video: Text-to-Video Generation without Text-Video Data [[paper]](https://arxiv.org/abs/2209.14792) [[project page]](https://make-a-video.github.io/)
@@ -68,12 +72,28 @@ Novel view synthesis with **a single input image** based on **3D geometry**.
 
 ## 3D Photography Videos
 3D Photography with dynamics. The works that use a single image as input:
+- `[CVPR 2026]` Diff4Splat: Controllable 4D Scene Generation with Latent Dynamic Reconstruction Models [[paper]](https://arxiv.org/abs/2511.00503) [[project page]](https://paulpanwang.github.io/Diff4Splat) ☃️
+- `[ECCV 2026]` MoGe4D: Geometry-Aware Single-Image 4D Synthesis via Dense Trajectory Generation [[paper]](https://arxiv.org/abs/2512.05044) [[code]](https://github.com/Zhangyr2022/MoGe4D) :cloud:
+- `[ECCV 2026]` One4D: Unified 4D Generation and Reconstruction via Decoupled LoRA Control [[paper]](https://arxiv.org/abs/2511.18922) [[project page]](https://mizhenxing.github.io/One4D) [[code]](https://github.com/MiZhenxing/One4D)
+- `[PG 2026]` Dream4D: Lifting Camera-Controlled Image-to-Video towards Spatiotemporally Consistent 4D Generation [[paper]](https://arxiv.org/abs/2508.07769)
+- `[TMM 2026]` DreamJourney: Perpetual View Generation with Video Diffusion Models [[paper]](https://arxiv.org/abs/2506.17705) [[project page]](https://dream-journey.vercel.app) :cloud:
+- `[ACM MM 2025]` HoloTime: Taming Video Diffusion Models for Panoramic 4D Scene Generation [[paper]](https://arxiv.org/abs/2504.21650) [[project page]](https://zhouhyocean.github.io/holotime/) [[code]](https://github.com/PKU-YuanGroup/HoloTime) ☃️
+- `[ICCV 2025]` Learning an Implicit Physics Model for Image-based Fluid Simulation [[paper]](https://arxiv.org/abs/2508.08254) [[project page]](https://physfluid.github.io/) ☃️
+- `[ICCV 2025]` Free4D: Tuning-free 4D Scene Generation with Spatial-Temporal Consistency [[paper]](https://arxiv.org/abs/2503.20785) [[project page]](https://free4d.github.io/) [[code]](https://github.com/TQTQliu/Free4D) ☃️
+- `[ICCV 2025]` DimensionX: Create Any 3D and 4D Scenes from a Single Image with Controllable Video Diffusion [[paper]](https://arxiv.org/abs/2411.04928) [[project page]](https://chenshuo20.github.io/DimensionX/) [[code]](https://github.com/wenqsun/DimensionX)
+- `[ICLR 2025]` Optimizing 4D Gaussians for Dynamic Scene Video from Single Landscape Images [[paper]](https://arxiv.org/abs/2504.05458) [[project page]](https://cvsp-lab.github.io/ICLR2025_3D-MOM/) ☃️
 - `[arXiv 2024]` VividDream: Generating 3D Scene with Ambient Dynamics [[paper]](https://vivid-dream-4d.github.io/assets/paper.pdf) [[project page]](https://vivid-dream-4d.github.io/) :cloud:☃️
 - `[ACM MM 2023]` Make-It-4D: Synthesizing a Consistent Long-Term Dynamic Scene Video from a Single Image [[paper]](https://arxiv.org/abs/2308.10257) :leaves::cloud:
 - `[IJCAI 2023]` Learning 3D Photography Videos via Self-supervised Diffusion on Single Images [[paper]](https://arxiv.org/abs/2302.10781)
 - `[CVPR 2023]` 3D Cinemagraphy from a Single Image [[paper]](https://arxiv.org/abs/2303.05724) [[code]](https://github.com/xingyi-li/3d-cinemagraphy) [[project page]](https://xingyi-li.github.io/3d-cinemagraphy/) :leaves::cloud:
 
 The works with multi-view or video input:
+- `[arXiv 2026]` OuroWorld: Bringing Any 3D World Alive as Diverse, Endlessly Looping 3D Cinemagraphs [[paper]](https://arxiv.org/abs/2610.12461) [[project page]](https://ouroworld.userwei.com) ☃️
+- `[arXiv 2026]` Make It Flow: Animating Water in 3D Gaussian Splatting Scenes [[paper]](https://arxiv.org/abs/2610.13860) ☃️
+- `[arXiv 2026]` Full-4D: Generating Full-Scope 4D Scenes from a Single-View Video [[paper]](https://arxiv.org/abs/2605.25500) [[project page]](https://ccxi1008.github.io/Full-4D/) ☃️
+- `[ICLR 2026]` UFO-4D: Unposed Feedforward 4D Reconstruction from Two Images [[paper]](https://arxiv.org/abs/2602.24290) [[project page]](https://ufo-4d.github.io) ☃️
+- `[CVPR 2025]` CAT4D: Create Anything in 4D with Multi-View Video Diffusion Models [[paper]](https://arxiv.org/abs/2411.18613) [[project page]](https://cat-4d.github.io) ☃️
+- `[NeurIPS 2024]` DreamScene4D: Dynamic Multi-Object Scene Generation from Monocular Videos [[paper]](https://arxiv.org/abs/2405.02280) [[project page]](https://dreamscene4d.github.io) [[code]](https://github.com/dreamscene4d/dreamscene4d) ☃️
 - `[SIGGRAPH 2024]` Modeling Ambient Scene Dynamics for Free-view Synthesis [[paper]](https://arxiv.org/abs/2406.09395) [[project page]](https://ambientgaussian.github.io/) ☃️
 - `[arXiv 2024]` LoopGaussian: Creating 3D Cinemagraph with Multi-view Images via Eulerian Motion Field [[paper]](https://arxiv.org/abs/2404.08966) [[code]](https://github.com/Pokerlishao/LoopGaussian) [[project page]](https://pokerlishao.github.io/LoopGaussian/) :cloud:
 - `[CVPR 2023]` 3D Video Loops from Asynchronous Input [[paper]](https://arxiv.org/abs/2303.05312) [[code]](https://github.com/limacv/VideoLoop3D) [[project page]](https://limacv.github.io/VideoLoop3D_web/) :airplane:
